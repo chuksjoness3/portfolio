@@ -173,7 +173,7 @@ Arthur Jarvis University — *Graduated 2022*
 - 📧 Email: [chuksjones773@gmail.com](mailto:chuksjones773@gmail.com)  
 - 📍 Uyo, Akwa Ibom State, Nigeria  
 - 📞 Phone: [+234 808 871 7569](tel:+2348088717569)  
-- 📄 [Download My CV](https://drive.google.com/file/d/1i_XX4G4coGEtfmRqVJu8Pu_iRmR95Hj3/view?usp=drive_link)  
+- 📄 [Download My CV](https://drive.google.com/file/d/1WxpbML1ccmdU9Dmj-XlF-stOVgEexTxX/view?usp=drive_link)  
 - 🌐 [LinkedIn](https://www.linkedin.com/in/chukwudi-jones-99152228a?utm_source=share&utm_campaign=share_via&utm_con)  
 - 🐦 [X (Twitter)](https://x.com/Chuks_Jonesss?t=z6N7eGt1EIGhbUMMEMscAA&s=09)  
 - 📘 [Facebook](https://www.facebook.com/share/1Bhi8Qo2b6/)
