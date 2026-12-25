@@ -147,6 +147,25 @@ Results-driven Business Developer and Data Analyst with over 5 years of experien
 - Built dimension tables, KPIs, and dashboards to aid business decisions.
    ![image](CAR SALES DASHBOARD.jpeg)
 
+  ### 🏥 Hospital Admissions & Pharmacy Dashboard (Power BI)
+📅 **2026** | 10 Analytics Hackathon, Health Track
+- Built a four-page report (Overview, Admissions, Patients, Inventory) on a model covering 45,000 admissions from 2020 to 2025.
+- Wrote DAX measures for length of stay, stock value and reorder alerts.
+- Surfaced key figures: 23,275 patients admitted, 5.2-day average stay, 40% emergency admissions and 44 low-stock items.
+- **Tools:** Power BI, DAX, data modelling
+  ![Executive Overview: Hospital Performance at a Glance](hospital-overview.png.png)
+  ![Admission Analytics: Trends and Patterns](hospital-admissions.png.png)
+  ![Patient Analytics: Demographics and Disease Profile](hospital-patients.png.png)
+  ![Pharmacy & Inventory: Stock Levels and Reorder Alerts](hospital-inventory.png.png)
+
+### 📞 Telecom Customer Churn & Retention Analysis (Power BI)
+📅 **2025** | Co-authored with Olusayo Kayode
+- Analysed 7,043 customer records to show who is leaving and why.
+- Found a 26.5% churn rate, with competitors the leading cause (45% of churned customers).
+- Built interactive views of churn reasons, offers and revenue by internet type, with demographic filters.
+- **Tools:** Power BI, DAX
+  ![Telecom Customer Churn & Retention Dashboard](telecom-churn-dashboard.png)
+
 ---
 
 ## 🎓 EDUCATION
