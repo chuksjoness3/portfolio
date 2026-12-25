@@ -64,21 +64,19 @@ Results-driven Business Developer and Data Analyst with over 5 years of experien
 
 
 ## 💼 WORK EXPERIENCE
+### 🔹 DATA ANALYST 
+**Landmark Business Academy, Nigeria**  
+📅 **October 2025 – Present**  
 
-### 🔹 Business Developer 
-**Betacare Nigeria ,Remote**  
-📅 **2025 - Present**  
--   Created monthly content (reels, skits, live sessions, collaborations) to boost brand visibility.
-- ubmitted monthly feedback reports on student engagement and outreach effectiveness.
--  Met KPIs across sales, partnerships, engagement, and reporting with consistent performance.
--    Earned milestone bonuses and commissions for exceeding subscription and partnership targets.
--  Identified partnership opportunities with HMOs, NGOs, universities, and wellness programs.
+-  Monitored the impact of implemented strategies, using data to fine-tune approaches and adapt to evolving business needs.
+-  Handling data extraction, transformation, and loading (ETL) processes, write complex queries for financial reporting, and maintain optimized database structures for efficient analysis.
+-  Conducting branch-level financial assessments, help businesses optimize revenue streams, identify operational inefficiencies, and support data-driven decision-making.
 
  ---
 
 ### 🔹 Data Analyst Internship
-**Reenite & Tekskillup ,Remote 2025**  
-📅 **2025**  
+**Reenite & Tekskillup ,Remote**  
+📅 **February 2025– September 2025**  
 -  Built predictive models using Logistic Regression, SVM, Random Forest, and Deep Learning.
 -  isualized key metrics and insights using Power BI and Microsoft Excel dashboards.
 -  Explored student engagement patterns and academic performance indicators.
@@ -90,16 +88,16 @@ Results-driven Business Developer and Data Analyst with over 5 years of experien
 
 ### 🔹 Data Analyst  
 **Aptech Computer Education, Nigeria**  
-📅 **2025**  
+📅 **January 2025 - October 2025**  
 - Created interactive financial dashboards using Power BI and optimized DAX formulas.  
 - Handled ETL processes, built complex queries for financial reports, and advised on performance improvement.  
 - Conducted branch-level financial assessments to identify inefficiencies and revenue opportunities.
 - Monitored the impact of implemented strategies, using data to fine-tune approaches and adapt to evolving business needs. 
 
  ---
-
+### 🔹 Business Analyst
 **Weatherford International, Nigeria**  
-📅 **2023 – 2024**  
+📅 **July 2023 – January 2025**  
 - Conducted root cause analysis to identify business bottlenecks and recommended actionable solutions.  
 - Designed and maintained Power BI dashboards to track KPIs and monitor strategic goals.  
 - Performed gap analysis and process optimization using data-driven insights.
@@ -107,22 +105,28 @@ Results-driven Business Developer and Data Analyst with over 5 years of experien
 ---
 
 ### 🔹 Data Analyst Intern  
-**Start Innovation Hub, Nigeria**  
-📅 **2023 –  2024**  
+**Start Innovation Hub, Uyo Nigeria**  
+📅 **July 2023 – May 2024**  
 - Gained mastery in Excel, Power BI, SQL, and Python for business reporting and dashboards.  
 - Used SQL queries for data extraction and Power BI to create real-time reports and KPIs.  
 - Applied VLOOKUP, PivotTables, and conditional formatting in Excel for business analysis.
 
 ---
+### 🔹 JUNIOR DATA ANALYST  
+**TURNER CONSTRUCTION LIMITED, Nigeria**  
+📅 **March 2022 - May 2023*  
+-  Utilizing tools like Excel, Python, or SQL to manipulate and transform raw data into a structured format.
+-  Conducting data cleaning and preprocessing to ensure accuracy and completeness of datasets.
+-  Developing data visualization techniques to present complex information in a clear and concise manner.
 
-### 🔹 Business Developer  
-**Landmark Careers Ltd, Nigeria**  
-📅 **2019 –  2023*  
+---
+
+### 🔹 DIGITAL MARKETING EXECUTIVE  
+**STONEEDGE CONSULTING, Nigeria**  
+📅 **2021 –  2022*  
 -  Drove student recruitment and conversion by promoting study-abroad opportunities through targeted digital marketing campaigns across social media and education platforms.
 -  Engaged prospective students through email marketing, webinars, and lead follow-ups, resulting in a steady increase in client inquiries and admissions.
 -   Advised students on suitable international programs and admission requirements, supporting them through every stage—from school selection to offer acceptance.
--    Built and maintained strong relationships with partner institutions to streamline admissions processes and improve placement success.
--    Implemented HR policies, ensuring compliance and fostering a positive work environment. 
 
 ---
 
@@ -158,7 +162,8 @@ Arthur Jarvis University — *Graduated 2022*
 -  **Start Innovation Hub** — Data Analysis Training  
 -  **Zarttalent Academy** — Data Analysis Certificate  
 -  **Coursera** — Google Data Analytics (In Progress or Completed)
-- **Reenite & Tekskillup** - Data Analytics Internship | 
+- **Reenite & Tekskillup** - Data Analytics Internship
+- **TS Academy** -Data Science training Completion
 
 
 ---
